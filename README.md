@@ -1,2 +1,2 @@
-# Memoth-que
+# Memothèque
 Application de gestion de mémoire 
